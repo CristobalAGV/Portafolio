@@ -1,0 +1,1242 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+:root {
+
+    --fondo: #080808;
+
+    --fondo-secundario: #111111;
+
+    --tarjeta: #181818;
+
+    --amarillo: #ffd700;
+
+    --amarillo-hover: #ffea00;
+
+    --blanco: #ffffff;
+
+    --gris: #aaaaaa;
+
+}
+
+
+body {
+
+    font-family:
+        'Segoe UI',
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(255, 215, 0, 0.12),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(255, 215, 0, 0.08),
+            transparent 30%
+        ),
+
+        var(--fondo);
+
+    color: var(--blanco);
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   BARRA DE NAVEGACIÓN
+========================================= */
+
+header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding: 18px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: rgba(8, 8, 8, 0.88);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom:
+        1px solid rgba(255, 215, 0, 0.15);
+
+    z-index: 1000;
+
+}
+
+
+.logo {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.logo span {
+
+    color: var(--amarillo);
+
+}
+
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+
+nav a {
+
+    color: #cccccc;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+
+}
+
+
+nav a:hover {
+
+    color: var(--amarillo);
+
+}
+
+
+/* =========================================
+   INICIO
+========================================= */
+
+.inicio {
+
+    min-height: 100vh;
+
+    padding:
+        150px 10%
+        80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 70px;
+
+}
+
+
+.inicio-texto {
+
+    max-width: 650px;
+
+}
+
+
+.etiqueta {
+
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    border:
+        1px solid var(--amarillo);
+
+    border-radius: 30px;
+
+    color: var(--amarillo);
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.inicio h1 {
+
+    font-size: 65px;
+
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+
+}
+
+
+.inicio h1 span {
+
+    display: block;
+
+    color: var(--amarillo);
+
+}
+
+
+.inicio h2 {
+
+    color: #dddddd;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.descripcion {
+
+    color: var(--gris);
+
+    font-size: 18px;
+
+    max-width: 600px;
+
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.botones {
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+}
+
+
+.btn {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+.principal {
+
+    background: var(--amarillo);
+
+    color: #000;
+
+}
+
+
+.principal:hover {
+
+    background: var(--amarillo-hover);
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(255, 215, 0, 0.3);
+
+}
+
+
+.secundario {
+
+    border:
+        1px solid var(--amarillo);
+
+    color: var(--amarillo);
+
+}
+
+
+.secundario:hover {
+
+    background: var(--amarillo);
+
+    color: #000;
+
+}
+
+
+/* =========================================
+   PERFIL
+========================================= */
+
+.perfil {
+
+    position: relative;
+
+}
+
+
+.circulo {
+
+    width: 340px;
+
+    height: 340px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ffd700,
+            #ff8c00,
+            #ffd700
+        );
+
+    box-shadow:
+
+        0 0 40px
+        rgba(255, 215, 0, 0.35);
+
+    animation:
+        flotar 4s ease-in-out infinite;
+
+}
+
+
+.iniciales {
+
+    width: 280px;
+
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: #0b0b0b;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 70px;
+
+    font-weight: bold;
+
+    color: var(--amarillo);
+
+}
+
+
+@keyframes flotar {
+
+    0% {
+
+        transform:
+            translateY(0px);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-15px);
+
+    }
+
+    100% {
+
+        transform:
+            translateY(0px);
+
+    }
+
+}
+
+
+/* TARJETA FLOTANTE */
+
+.tarjeta-flotante {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    left: -50px;
+
+    padding: 15px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #191919;
+
+    border:
+        1px solid var(--amarillo);
+
+    border-radius: 10px;
+
+    animation:
+        flotar 3s ease-in-out infinite;
+
+}
+
+
+.tarjeta-flotante span {
+
+    font-size: 25px;
+
+}
+
+
+.tarjeta-flotante small {
+
+    display: block;
+
+    color: var(--gris);
+
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.seccion {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 110px 8%;
+
+}
+
+
+.titulo {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+
+}
+
+
+.titulo span {
+
+    color: var(--amarillo);
+
+    font-weight: bold;
+
+}
+
+
+.titulo h2 {
+
+    font-size: 42px;
+
+    margin: 8px 0;
+
+}
+
+
+.titulo p {
+
+    color: var(--gris);
+
+}
+
+
+/* =========================================
+   SOBRE MÍ
+========================================= */
+
+.sobre-contenido {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+}
+
+
+.sobre-texto {
+
+    padding: 35px;
+
+    background: var(--tarjeta);
+
+    border-radius: 15px;
+
+    border-left:
+        4px solid var(--amarillo);
+
+}
+
+
+.sobre-texto h3 {
+
+    font-size: 26px;
+
+    color: var(--amarillo);
+
+    margin-bottom: 20px;
+
+}
+
+
+.sobre-texto p {
+
+    color: var(--gris);
+
+    margin-bottom: 15px;
+
+}
+
+
+.datos {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+.dato {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    background: var(--tarjeta);
+
+    border-radius: 12px;
+
+    border:
+        1px solid #292929;
+
+    transition: 0.3s;
+
+}
+
+
+.dato:hover {
+
+    transform:
+        translateX(8px);
+
+    border-color:
+        var(--amarillo);
+
+}
+
+
+.dato strong {
+
+    font-size: 30px;
+
+}
+
+
+.dato h3 {
+
+    color: var(--amarillo);
+
+}
+
+
+.dato p {
+
+    color: var(--gris);
+
+}
+
+
+/* =========================================
+   HABILIDADES
+========================================= */
+
+.habilidades-seccion {
+
+    padding:
+        110px 8%;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #0b0b0b,
+            #141414,
+            #0b0b0b
+        );
+
+}
+
+
+.habilidades {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.habilidad {
+
+    position: relative;
+
+    padding: 35px;
+
+    min-height: 320px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #191919,
+            #101010
+        );
+
+    border:
+        1px solid #292929;
+
+    border-radius: 18px;
+
+    transition: 0.4s;
+
+    overflow: hidden;
+
+}
+
+
+.habilidad:hover {
+
+    transform:
+        translateY(-10px);
+
+    border-color:
+        var(--amarillo);
+
+    box-shadow:
+
+        0 15px 35px
+        rgba(255, 215, 0, 0.15);
+
+}
+
+
+.numero {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 10px;
+
+    color: #333;
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+}
+
+
+.icono {
+
+    font-size: 50px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.habilidad h3 {
+
+    font-size: 27px;
+
+    color: var(--amarillo);
+
+    margin-bottom: 12px;
+
+}
+
+
+.habilidad p {
+
+    color: var(--gris);
+
+    margin-bottom: 25px;
+
+}
+
+
+.barra {
+
+    width: 100%;
+
+    height: 6px;
+
+    background: #292929;
+
+    border-radius: 10px;
+
+}
+
+
+.barra div {
+
+    height: 100%;
+
+    border-radius: 10px;
+
+    background: var(--amarillo);
+
+}
+
+
+.python {
+
+    width: 80%;
+
+}
+
+
+.java {
+
+    width: 70%;
+
+}
+
+
+.sql {
+
+    width: 45%;
+
+}
+
+
+/* =========================================
+   PROYECTOS
+========================================= */
+
+.proyectos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.proyecto {
+
+    position: relative;
+
+    padding: 35px;
+
+    background: var(--tarjeta);
+
+    border-radius: 18px;
+
+    border:
+        1px solid #292929;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+}
+
+
+.proyecto:hover {
+
+    transform:
+        translateY(-10px);
+
+    border-color:
+        var(--amarillo);
+
+    box-shadow:
+
+        0 15px 40px
+        rgba(255, 215, 0, 0.12);
+
+}
+
+
+.proyecto-numero {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 10px;
+
+    font-size: 50px;
+
+    font-weight: bold;
+
+    color: #252525;
+
+}
+
+
+.proyecto-icono {
+
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        rgba(255, 215, 0, 0.1);
+
+    border-radius: 12px;
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.categoria {
+
+    color:
+        var(--amarillo);
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: bold;
+
+}
+
+
+.proyecto h3 {
+
+    font-size: 27px;
+
+    margin: 10px 0 15px;
+
+}
+
+
+.proyecto p {
+
+    color: var(--gris);
+
+}
+
+
+.proyecto-link {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    color: var(--amarillo);
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+
+.proyecto-link:hover {
+
+    color: white;
+
+}
+
+
+/* =========================================
+   CONTACTO
+========================================= */
+
+.contacto {
+
+    padding:
+        120px 20px;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(255, 215, 0, 0.2),
+            transparent 50%
+        ),
+
+        #101010;
+
+}
+
+
+.contacto-contenido {
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+
+.contacto-contenido > p:first-child {
+
+    color: var(--amarillo);
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+}
+
+
+.contacto h2 {
+
+    font-size: 55px;
+
+    margin: 15px 0;
+
+}
+
+
+.contacto p {
+
+    color: var(--gris);
+
+}
+
+
+.github {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 14px 28px;
+
+    background: var(--amarillo);
+
+    color: #000;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+
+.github:hover {
+
+    background:
+        var(--amarillo-hover);
+
+    transform:
+        translateY(-4px);
+
+}
+
+
+button {
+
+    display: block;
+
+    margin: 20px auto 0;
+
+    padding: 12px 25px;
+
+    background: transparent;
+
+    color: var(--amarillo);
+
+    border:
+        1px solid var(--amarillo);
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+button:hover {
+
+    background: var(--amarillo);
+
+    color: #000;
+
+}
+
+
+#mensaje {
+
+    margin-top: 20px;
+
+    color: var(--amarillo);
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: #050505;
+
+}
+
+
+.footer-logo {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+}
+
+
+.footer-logo span {
+
+    color: var(--amarillo);
+
+}
+
+
+footer p {
+
+    color: var(--gris);
+
+    margin: 5px;
+
+}
+
+
+footer small {
+
+    display: block;
+
+    color: #555;
+
+    margin-top: 20px;
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+
+
+    header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+
+    }
+
+
+    nav {
+
+        gap: 12px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .inicio {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 170px;
+
+    }
+
+
+    .inicio h1 {
+
+        font-size: 45px;
+
+    }
+
+
+    .descripcion {
+
+        margin: auto;
+
+    }
+
+
+    .botones {
+
+        justify-content: center;
+
+    }
+
+
+    .circulo {
+
+        width: 270px;
+
+        height: 270px;
+
+    }
+
+
+    .iniciales {
+
+        width: 220px;
+
+        height: 220px;
+
+        font-size: 55px;
+
+    }
+
+
+    .tarjeta-flotante {
+
+        left: -20px;
+
+    }
+
+
+    .sobre-contenido {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .habilidades {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .proyectos {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .contacto h2 {
+
+        font-size: 40px;
+
+    }
+
+}
