@@ -796,11 +796,8 @@ nav a:hover {
 
     display: grid;
 
-    grid-template-columns: 1fr;
-
-    max-width: 700px;
-
-    margin: auto;
+    grid-template-columns:
+        repeat(2, 1fr);
 
     gap: 25px;
 
@@ -1223,6 +1220,13 @@ footer small {
 
 
     .habilidades {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .proyectos {
 
         grid-template-columns: 1fr;
 
